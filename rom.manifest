@@ -1,0 +1,22 @@
+{
+  "title": "grokCHAT",
+  "sku": "cc.grk",
+  "id": "cc.grk",
+  "profile": "desk",
+  "width": 560,
+  "height": 720,
+  "debug": false,
+  "port": 43192,
+  "spawn": [
+    "python",
+    "prod\\grk_sys\\server.py"
+  ],
+  "description": "Grok on the Rosewood desk. Opens grok.com with quiet Back, Forward, Reload, and page zoom, leaving the room to the conversation.",
+  "producer_id": "cc",
+  "producer": "CC",
+  "producer_chip": "cc",
+  "category": "Core OS",
+  "rom_format": 1,
+  "version": "v0.1.0",
+  "repo": "meandgrok/grokchat-tool"
+}
