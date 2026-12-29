@@ -12,6 +12,12 @@ grokCHAT puts Grok on the Rosewood desk. It opens grok.com with quiet Back, Forw
 
 Part of [Rosewood OS](https://github.com/meandgrok/rom-deck-surface), shared as part of [me & grok](https://github.com/meandgrok). Design rules: [rosewood-hig](https://github.com/meandgrok/rosewood-hig).
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/grokchat-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/screenshots/grokchat-light.png">
+  <img alt="grokCHAT showing the signed-out Grok start page, asking What’s on the agenda today?" src="docs/screenshots/grokchat-light.png" width="100%">
+</picture>
+
 ## How it shows pages
 
 - **Inside Rosewood Desktop (the Electron shell):** grokCHAT hosts a Chromium `<webview partition="persist:rosewood">`, so sites that refuse iframes render normally and sign-ins survive restarts.
