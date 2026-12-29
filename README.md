@@ -1,4 +1,8 @@
-![grokCHAT](header.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/banner/grokchat-banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/banner/grokchat-banner-light.png">
+  <img alt="grokCHAT: Keep Grok open beside every ROM on your desk." src="docs/banner/grokchat-banner-light.png" width="100%">
+</picture>
 
 # grokCHAT · cc.grk
 
